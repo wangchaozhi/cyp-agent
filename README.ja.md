@@ -1,6 +1,10 @@
 <div align="center">
   <img src="docs/logo.svg" width="96" height="96" alt="cyp-agent Logo" />
   <h1>cyp-agent</h1>
+
+<p align="center">
+  <img src="docs/cover.png" alt="cyp-agent cover" width="800" />
+</p>
   <p><strong>リスク管理優先・Human-in-the-Loop の暗号資産マルチエージェント取引アシスタント（Go バックエンド + React）</strong></p>
 
   <p>
