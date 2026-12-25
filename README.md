@@ -1,6 +1,10 @@
 <div align="center">
   <img src="docs/logo.svg" width="96" height="96" alt="cyp-agent Logo" />
   <h1>cyp-agent</h1>
+
+<p align="center">
+  <img src="docs/cover.png" alt="cyp-agent cover" width="800" />
+</p>
   <p><strong>风控优先、人在环的加密资产多智能体交易助手（Go 后端 + React 仪表盘）</strong></p>
 
   <p>
